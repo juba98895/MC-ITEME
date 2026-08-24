@@ -1,0 +1,1 @@
+python -c import urllib.request; u='https://raw.githubusercontent.com/Complexity-ML/minecraft-data-26.2/main/data/pc/26.2/items.json'; d=urllib.request.urlopen(u).read(); open('/mnt/data/items26.2.json','wb').write(d); print(len(d))
